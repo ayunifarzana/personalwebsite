@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Nur Ayuni Farzana Binti M Zamri">
+<meta name="description" content="Personal biodata and portfolio website of Nur Ayuni Farzana - IMD318 Individual Project, UiTM.">
+<title>NUR AYUNI FARZANA | Personal Biodata Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="startPage()" onkeydown="keyPress(event)" style="overflow:hidden">
+
+<div id="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="ring"></div><div class="ring r2"></div><div id="floaters"></div></div>
+
+<div id="welcome">
+  <div class="w-box">
+    <div class="w-photo"><img src="profile1.jpg" alt="Profile picture of Nur Ayuni Farzana"></div>
+    <p class="w-small">HELLO, I AM NUR AYUNI FARZANA</p>
+    <p class="w-title">WELCOME TO MY PROFILE</p>
+    <p class="w-tag">A Little About Me, My Journey, and My Dreams</p>
+    <button class="w-btn" onclick="enterSite()">CLICK TO ENTER</button>
+    <p class="w-hint">&#128266; Music will play when you enter</p>
+  </div>
+</div>
+
+<a class="skip" href="#home">Skip to content</a>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#home">[A<span>F</span>]</a>
+    <button id="navToggle" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+    <nav id="menu" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">HOME</a></li><li><a href="#biodata">BIODATA</a></li><li><a href="#education">EDUCATION</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li><li><a href="#gallery">GALLERY</a></li><li><a href="#videos">VIDEOS</a></li><li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#archives">ARCHIVES</a></li><li><a href="#music">MUSIC</a></li><li><a href="#interests">INTERESTS</a></li><li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section id="home" class="page on">
+  <div class="giant" aria-hidden="true">AYUNI</div>
+  <div class="topline"><span><b>INFORMATION MANAGEMENT</b>UiTM STUDENT</span><span>UiTM SEGAMAT <i>&#10022;</i></span></div>
+  <div class="hero">
+    <div class="hero-left">
+      <p class="hello" id="greeting">Hello, I'm</p>
+      <h1>NUR AYUNI<br>FARZANA</h1>
+      <p class="role">Information Management Student</p>
+      <p>I am a student of <abbr title="Universiti Teknologi MARA">UiTM</abbr> studying Diploma in Information Management. Motivated and enthusiastic, I enjoy learning new things and always strive to become a better version of myself.</p>
+      <a class="btn fill" href="#biodata">EXPLORE MY PROFILE</a><a class="btn line" href="#gallery">VIEW MY GALLERY</a>
+      <p id="clock"></p>
+    </div>
+    <div class="hero-photo">
+      <img src="profile-cutout.png" alt="Profile picture of Nur Ayuni Farzana">
+     
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3.59</b><small>CURRENT<br>CGPA</small></div>
+      <div class="stat"><b>3x</b><small>DEAN'S LIST<br>AWARDS</small></div>
+      <div class="stat"><b>12+</b><small>PROJECTS &amp;<br>PROGRAMMES</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="biodata" class="page">
+  <p class="kicker">get to know me</p>
+  <h2 class="st">BIODATA</h2>
+  <p class="sub">Personal information of myself</p>
+  <div class="bio-split">
+    <div class="card profile">
+      <div class="arch"><img src="profile3.jpg" alt="Ayuni"></div>
+      <h3>Ayuni</h3>
+      <p class="hand">&ldquo;Dream with purpose, work with passion, and grow with every experience.&rdquo;</p>
+      <h4>MY QUOTE</h4>
+      <pre>"Small steps
+every day lead
+to big achievements."</pre>
+    </div>
+    <div>
+      <div class="grid bio-grid">
+        <div class="card bio-card"><small>Full Name</small><p>Nur Ayuni Farzana Binti M Zamri</p></div>
+        <div class="card bio-card"><small>Preferred Name</small><p>Ayuni</p></div>
+        <div class="card bio-card"><small>Date of Birth</small><p><time datetime="2006-11-21">21 November 2006</time></p></div>
+        <div class="card bio-card"><small>Place of Birth</small><p>Cheras, Kuala Lumpur</p></div>
+        <div class="card bio-card"><small>Age</small><p>20 years old</p></div>
+        <div class="card bio-card"><small>Nationality</small><p>Malaysian</p></div>
+        <div class="card bio-card"><small>Gender</small><p>Female</p></div>
+        <div class="card bio-card"><small>Current Residence</small><p>Muar, Johor</p></div>
+        <div class="card bio-card wide"><small>Personal Introduction</small>
+          <p>My name is <b>Nur Ayuni Farzana</b>, and I am an <i>Information Management student</i> at Universiti Teknologi MARA (UiTM). I am a <strong>responsible and hardworking person</strong> who enjoys learning new things, gaining experience, and working with others. I believe that every experience is an opportunity to grow. I am the 2<sup>nd</sup> child in my family and I enjoy drinking plain water because it keeps me hydrated and helps me stay refreshed. After all, water is H<sub>2</sub>O and it is essential for our body.</p></div>
+        <div class="card bio-card wide"><small>My Goals</small>
+          <ol type="1"><li>Complete my studies successfully</li><li>Build skills for my future career</li><li>Earn a good income and achieve financial stability</li></ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="page">
+  <p class="kicker">my journey</p>
+  <h2 class="st">EDUCATION</h2>
+  <p class="sub">My educational journey from school to university</p>
+  <div class="timeline">
+    <div class="t-item"><div class="card"><span class="year">2016 - 2017</span><h3>Pre School</h3><p class="org">Tabika Kemas Sri Pengkalan</p></div></div>
+    <div class="t-item"><div class="card"><span class="year">2013 - 2018</span><h3>Primary School</h3><p class="org">SK Pekan Bahru, Muar, Johor</p></div></div>
+    <div class="t-item"><div class="card"><span class="year">2019 - 2023</span><h3>Secondary School</h3><p class="org">SMA Ad-Diniah Parit Subari</p>
+      <h4>ACHIEVEMENTS</h4>
+      <ol type="I"><li>4<sup>th</sup> place - Parliamentary Debate Competition 2023 (State Level)</li><li>1<sup>st</sup> place - Choral Speaking Competition 2022 (District Level)</li><li>2<sup>nd</sup> place - Young Journalist Competition 2022 (District Level)</li><li>2<sup>nd</sup> place - Parliamentary Debate Competition 2023 (District Level)</li><li>Participated in Choral Speaking Competition 2019 (District Level)</li></ol></div></div>
+    <div class="t-item"><div class="card"><span class="year">2024 - Present</span><h3>Universiti Teknologi MARA (Segamat Campus)</h3><p class="org">Faculty of Information Science - <b>Diploma in Information Management</b></p>
+      <h4>ACHIEVEMENTS</h4>
+      <ol type="I"><li>Dean's List Award (1<sup>st</sup> semester)</li><li>Dean's List Award (2<sup>nd</sup> semester)</li><li>Dean's List Award (4<sup>th</sup> semester)</li><li>Committee Member of the Residential College Representative Council (JPK), Kolej Kediaman C, UiTM Johor - Session 2026/2027</li></ol></div></div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <caption>Academic Summary of Ayuni Farzana</caption>
+      <thead><tr><th rowspan="2">Level</th><th colspan="2">Details</th><th rowspan="2">Result</th></tr><tr><th>Institution</th><th>Period</th></tr></thead>
+      <tbody>
+        <tr><td>Primary</td><td>SK Pekan Bahru, Muar</td><td>6 Years</td><td><b>UPSR</b> - 1A, 3B, 2C</td></tr>
+        <tr><td>Secondary</td><td>SMA Ad-Diniah Parit Subari</td><td>5 Years</td><td><b>SPM</b> - 7A, 3B, 1C</td></tr>
+        <tr><td>University</td><td>Universiti Teknologi MARA (Segamat Campus)</td><td>2.5 Years</td><td><b>CGPA</b> - 3.59</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Last updated: 20 November 2026</td></tr></tfoot>
+    </table>
+  </div>
+</section>
+
+<section id="experience" class="page">
+  <p class="kicker">what i've done</p>
+  <h2 class="st">EXPERIENCE</h2>
+  <p class="sub">Work, internships, projects, leadership and activities</p>
+  <div class="marq" aria-hidden="true"><div>LEADERSHIP &#10022; TEAMWORK &#10022; COMMUNICATION &#10022; EVENT PLANNING &#10022; RECORDS MANAGEMENT &#10022; MULTIMEDIA &#10022; VOLUNTEERING &#10022; LEADERSHIP &#10022; TEAMWORK &#10022; COMMUNICATION &#10022; EVENT PLANNING &#10022; RECORDS MANAGEMENT &#10022; MULTIMEDIA &#10022; VOLUNTEERING &#10022; </div></div>
+  <div class="exp-stage"><div class="exp-tabs" id="expTabs"></div><div class="exp-list">
+    <div class="card exp" data-short="Exco JPK" data-n="01"><div></div><div>
+      <h3>Exco Kualiti &amp; EKSA - Residential College Representative Council (JPK), Kolej Kediaman C</h3>
+      <p class="org">Universiti Teknologi MARA (UiTM) Johor</p><p class="dur">2026 - 2027</p>
+      <ul><li>Responsible for looking after students' welfare and addressing their needs and concerns within the residential college.</li><li>Involved in planning and organising programmes to improve students' well-being, comfort and living environment.</li><li>Worked together with other committee members to create a better, cleaner and more comfortable living environment for students.</li></ul>
+      <span class="tag">Leadership &amp; Teamwork</span><span class="tag">Communication Skills</span><span class="tag">Event Planning</span></div></div>
+    <div class="card exp" data-short="Internship" data-n="02"><div></div><div>
+      <h3>Internship - Industrial Training</h3>
+      <p class="org">Pertubuhan Peladang Muar Selatan</p><p class="dur">27 July 2026 - 18 September 2026</p>
+      <ul><li>Gained practical experience in administrative and records management tasks.</li><li>Assisted in handling incoming and outgoing correspondence, filing, document labelling and records arrangement.</li><li>Performed data entry and updated financial and administrative records using Microsoft Excel.</li></ul>
+      <span class="tag">Record Management</span><span class="tag">Administration</span><span class="tag">Microsoft Excel</span></div></div>
+    <div class="card exp" data-short="Programme Director" data-n="03"><div></div><div>
+      <h3>Programme Director - Future Skills Workshop 2026</h3>
+      <p class="org">Residential College Representative Council (JPKC), UiTM Johor</p><p class="dur">20 June 2026</p>
+      <ul><li>Led the planning and organisation of the Future Skills Workshop 2026 to enhance students' digital and technical skills.</li><li>Coordinated committee members, task assignments and programme preparations to ensure smooth event management.</li><li>Monitored programme activities and ensured that the workshop objectives were achieved successfully.</li></ul>
+      <span class="tag">Leadership</span><span class="tag">Programme Management</span></div></div>
+    <div class="card exp" data-short="Rakan Kaunselor" data-n="04"><div></div><div>
+      <h3>Rakan Kaunselor Club</h3>
+      <p class="org">Universiti Teknologi MARA (UiTM)</p><p class="dur">2024 - 2026</p>
+      <ul><li>Participated in programmes that promote mental health awareness and students' emotional well-being.</li><li>Supported activities that encourage positive communication, peer support and personal development.</li><li>Collaborated with club members in organising student engagement and awareness activities.</li></ul>
+      <span class="tag">Communication</span><span class="tag">Peer Support</span></div></div>
+    <div class="card exp" data-short="Community Service" data-n="05"><div></div><div>
+      <h3>Community Service Club</h3>
+      <p class="org">Universiti Teknologi MARA (UiTM)</p><p class="dur">Semester 2 - 2025</p>
+      <ul><li>Participated in community service activities and volunteer programmes.</li><li>Contributed to initiatives that support community welfare and social responsibility.</li><li>Worked together with club members to plan and carry out community engagement activities.</li></ul>
+      <span class="tag">Volunteering</span><span class="tag">Teamwork</span></div></div>
+    <div class="card exp" data-short="Kesatria" data-n="06"><div></div><div>
+      <h3>Kesatria Co-Curricular Programme</h3>
+      <p class="org">Universiti Teknologi MARA (UiTM)</p><p class="dur">Semester 1 - 2024</p>
+      <ul><li>Participated in the Kesatria co-curricular programme as part of university student development activities.</li><li>Engaged in physical activities, team exercises and group-based training.</li><li>Developed discipline, leadership, teamwork and self-confidence through co-curricular participation.</li></ul>
+      <span class="tag">Discipline</span><span class="tag">Teamwork</span></div></div>
+  </div></div>
+</section>
+
+<section id="gallery" class="page">
+  <p class="kicker">little moments</p>
+  <h2 class="st">GALLERY</h2>
+  <p class="sub">Pick a category, then click any photo to view it larger</p>
+  <div class="chips" id="galChips"></div>
+  <div id="galleryBody"></div>
+</section>
+
+<section id="videos" class="page">
+  <p class="kicker">A Chapter to </p>
+  <h2 class="st">Remember</h2>
+  <p class="sub">Scroll to the video and it plays by itself. Click the side cards or use the arrows to switch. Background music pauses while a video plays.</p>
+  <div class="vflow" id="vFlow"></div>
+  <div class="vbar">
+    <button onclick="moveVideo(-1)" aria-label="Previous video">&#8249;</button>
+    <div class="vmini"><b id="vNum">01</b><div><strong id="vName"></strong><small id="vSub"></small></div></div>
+    <button onclick="moveVideo(1)" aria-label="Next video">&#8250;</button>
+  </div>
+  <div class="vdots" id="vDots"></div>
+</section>
+
+<section id="projects" class="page">
+  <p class="kicker">made with love</p>
+  <h2 class="st">PROJECTS</h2>
+  <p class="sub">My posters, assignments and completed projects. Click any image to view it larger</p>
+  <div class="grid proj-grid" id="projGrid"></div>
+</section>
+
+<section id="archives" class="page">
+  <p class="kicker">keepsakes</p>
+  <h2 class="st">LITTLE ARCHIVES</h2>
+  <p class="sub"><em>A little collection of moments I wanted to keep.</em></p>
+  <div class="archive-list" id="archiveList"></div>
+  <p class="a-note">Click a thumbnail to view it larger. Click a title to open its link.</p>
+</section>
+
+<section id="music" class="page">
+  <p class="kicker">on repeat</p>
+  <h2 class="st">MUSIC</h2>
+  <p class="sub">Songs I keep coming back to. Press play and stay a while.</p>
+  <div class="music-wrap">
+    <div class="vinyl-side"><div class="vinyl" aria-hidden="true"></div><h3 id="musicTitle"></h3><p id="musicNote"></p><small>Powered by Spotify</small></div>
+    <div class="player-side">
+      <iframe id="spotifyFrame" title="Spotify player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <button class="mute-btn" onclick="pauseMusic()">&#9208; Pause website background music</button>
+    </div>
+  </div>
+</section>
+
+<section id="interests" class="page">
+  <p class="kicker">things i love</p>
+  <h2 class="st">A LITTLE ABOUT ME</h2>
+  <p class="sub">Hobbies, favourite activities and personal skills</p>
+  <div class="grid int-grid">
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#127916;</i></span><h3>Video Editing</h3><small> Digital Storytelling &#9825;</small></div><div class="back"><h3>Video Editing</h3><p>Turning random clips into stories and memories through editing, music, and creative storytelling.</p></div></div></div>
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#127912;</i></span><h3>Graphic Design</h3><small>Poster & Layout Design &#9825;</small></div><div class="back"><h3>Graphic Design</h3><p>Playing with colours, layouts, and ideas to create visuals that reflect my creativity.</p></div></div></div>
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#128450;</i></span><h3>Archives &amp; Records</h3><small>Digital Archiving&#9825;</small></div><div class="back"><h3>Archives &amp; Records</h3><p>A little love for organizing information, preserving memories, and keeping things meaningful.</p></div></div></div>
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#127872;</i></span><h3>Event Planning</h3><small>Programme Management &#9825;</small></div><div class="back"><h3>Event Planning</h3><p>From planning the little details to seeing an idea come to life, I enjoy being part of the process.</p></div></div></div>
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#127911;</i></span><h3>Music</h3><small>Music & Creativity &#9825;</small></div><div class="back"><h3>Music</h3><p>A playlist for every mood, every phase, and every little moment in life.</p></div></div></div>
+    <div class="flip" tabindex="0"><div><div class="front"><span class="icon"><i>&#128248;</i></span><h3>Documenting Memories</h3><small>Capturing Moments
+ &#9825;</small></div><div class="back"><h3>Documenting Memories</h3><p>Collecting moments I never want to forget, one photo and video at a time.</p></div></div></div>
+  </div>
+  <div class="card skills-box"><h3>Personal Skills</h3><ul class="custom"><li>Communication</li><li>Teamwork</li><li>Time management</li></ul></div>
+</section>
+
+<section id="contact" class="page">
+  <p class="kicker">say hi</p>
+  <h2 class="st">CONTACT</h2>
+  <div class="contact-box">
+    <p class="grey">I would love to connect with you! Feel free to reach out for collaboration, friendship or just to say hello.</p>
+    <p class="email-line">Email: <a href="mailto:ayunifarzanaa@gmail.com">ayunifarzanaa@gmail.com</a></p>
+    <div class="socials">
+      <a href="https://www.instagram.com/ynifarzn?hvrq=NDJ4YXQyazUyd2Fr&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/nur-ayuni-farzana-binti-m-zamri-0347453b4" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/ayunifarzana" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <h3 class="small-title">Useful Links</h3>
+    <div class="links-row">
+      <a href="https://uitm.edu.my" target="_blank" rel="noopener"><img src="uitm-thumb.jpg" alt="UiTM thumbnail">UiTM Official</a>
+      <a href="https://www.w3schools.com" target="_blank" rel="noopener"><img src="w3-thumb.jpg" alt="W3Schools thumbnail">W3Schools</a>
+      <a href="https://github.com" target="_blank" rel="noopener"><img src="github-thumb.jpg" alt="GitHub thumbnail">GitHub</a>
+    </div>
+  </div>
+  <div class="mapbox">
+    <h3 class="small-title">Quick Explorer (Image Map)</h3>
+    <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='110'%3E%3Crect width='600' height='110' fill='%2308050a'/%3E%3Crect x='5' y='5' width='190' height='100' rx='12' fill='none' stroke='%23ff4ecd' stroke-width='2'/%3E%3Crect x='205' y='5' width='190' height='100' rx='12' fill='none' stroke='%23ff1fa9' stroke-width='2'/%3E%3Crect x='405' y='5' width='190' height='100' rx='12' fill='none' stroke='%23ff4ecd' stroke-width='2'/%3E%3Cg fill='%23fff0fa' font-family='Georgia' font-size='20' text-anchor='middle'%3E%3Ctext x='100' y='62'%3EBiodata%3C/text%3E%3Ctext x='300' y='62'%3EGallery%3C/text%3E%3Ctext x='500' y='62'%3EProjects%3C/text%3E%3C/g%3E%3C/svg%3E" width="600" height="110" usemap="#explorer" alt="Clickable map with Biodata, Gallery and Projects">
+    <map name="explorer">
+      <area shape="rect" coords="5,5,195,105" href="#biodata" alt="Go to Biodata">
+      <area shape="rect" coords="205,5,395,105" href="#gallery" alt="Go to Gallery">
+      <area shape="rect" coords="405,5,595,105" href="#projects" alt="Go to Projects">
+    </map>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a class="brand" href="#home">[A<span>F</span>]</a>
+  <p class="grey">Designed with Passion</p>
+  <ul>
+    <li><a href="#home">Home</a></li><li><a href="#biodata">Biodata</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#videos">Videos</a></li><li><a href="#projects">Projects</a></li><li><a href="#archives">Archives</a></li><li><a href="#music">Music</a></li><li><a href="#interests">Interests</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <small>&copy; <span id="year"></span> Nur Ayuni Farzana Binti M Zamri. All rights reserved.</small>
+  <small>Statement of responsibility: This website was created by Nur Ayuni Farzana Binti M Zamri, UiTM ID [2024412928], Class [JSI1105B], for IMD318 Individual Project. The author is responsible for all content.</small>
+  <small>Created: <time datetime="2026-10-29">29 OCTOBER 2026</time> | Last updated: 20 November 2026</small>
+  <small class="foot-note">thank you for stopping by &#9825; &mdash; every little moment counts.</small>
+</footer>
+
+<button id="musicBtn" onclick="toggleMusic()" aria-label="Play or pause music">&#128263;</button>
+<a id="toTop" href="#" onclick="window.scrollTo(0,0);return false" aria-label="Back to top">&#8593;</a>
+<div id="lightbox" onclick="closeBox()"><img id="lbImg" alt=""><p id="lbCap"></p></div>
+<audio id="bgm" loop><source src="Lesungpipi.mp3" type="audio/mpeg"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
